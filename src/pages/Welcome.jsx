@@ -1,4 +1,4 @@
-import './Welcome.css'
+import './welcome.css'
 import Footer from '../components/Footer'
 export default function Welcome() {
     return (
